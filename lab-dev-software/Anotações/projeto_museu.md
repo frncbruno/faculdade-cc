@@ -6,8 +6,8 @@ CREATE DATABASE IF NOT EXISTS museu_treze_de_maio
 USE museu_treze_de_maio;
 
 CREATE TABLE IF NOT EXISTS USUARIO (
-                                       id_usuario INT AUTO_INCREMENT PRIMARY KEY,
-                                       nome VARCHAR(120) NOT NULL,
+    id_usuario INT AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(120) NOT NULL,
     email VARCHAR(150) NOT NULL UNIQUE,
     senha VARCHAR(255) NOT NULL,
     perfil_acesso INT NOT NULL,
